@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="MD. Hridoy Bhuiya — Computing and Information Systems student, aspiring Software & AI Engineer. Explore learning projects, skills, and contact details.">
+<meta name="author" content="MD. Hridoy Bhuiya">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="MD. Hridoy Bhuiya | Software & AI Engineer">
+<meta property="og:description" content="Student portfolio showcasing software development and AI interests, practice concepts, and learning journey.">
+<meta property="og:url" content="https://hridoypro1.github.io/">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<title>MD. Hridoy Bhuiya | Software & AI Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#2563eb;--ink:#14213d;--muted:#64748b;--line:#e5edf7;--pale:#eff6ff}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}.skip-link{position:absolute;left:-999px;top:8px;background:#fff;color:#1d4ed8;padding:10px;z-index:20}.skip-link:focus{left:8px}
+body{font-family:Inter,Arial,sans-serif;color:var(--ink);line-height:1.65}
+a{text-decoration:none;color:inherit}.container{width:min(1100px,90%);margin:auto}
+header{position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:800;font-size:1.15rem}.logo span,h1 span{color:var(--blue)}
+.navlinks{display:flex;align-items:center;gap:25px;color:#1d4ed8;font-size:.92rem;font-weight:700}
+.navlinks a:hover{color:#0ea5e9;text-decoration:underline;text-underline-offset:5px}.navlinks a:not(.btn){color:#1d4ed8}body.dark .navlinks a:not(.btn){color:#93c5fd}
+.btn{display:inline-block;padding:11px 19px;border-radius:10px;background:var(--blue);border:1px solid var(--blue);color:white;font-weight:700;transition:.2s}
+.btn:hover{background:#1d4ed8;transform:translateY(-2px)}.btn.light{background:white;color:var(--blue)}
+.hero{padding:100px 0;background:radial-gradient(circle at 85% 25%,#dbeafe,transparent 28%),linear-gradient(120deg,#f8fbff,#fff)}
+.hero-grid{display:grid;grid-template-columns:1.4fr .6fr;gap:45px;align-items:center}
+.badge{display:inline-block;background:#dbeafe;color:#1d4ed8;padding:7px 13px;border-radius:30px;font-weight:700;font-size:.82rem;margin-bottom:20px}
+h1{font-size:clamp(2.7rem,6vw,4.6rem);line-height:1.1;letter-spacing:-2.5px;margin-bottom:20px}
+.hero p{color:var(--muted);font-size:1.05rem;max-width:620px;margin-bottom:27px}
+.actions{display:flex;gap:12px;flex-wrap:wrap}.social-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:20px}.social-link{font-size:.9rem;font-weight:700;color:#1d4ed8;border-bottom:1px solid #93c5fd;padding:3px 0}.social-link:hover{color:#0284c7}body.dark .social-link{color:#93c5fd}.project-note{font-size:.78rem!important;color:#92400e!important;background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:8px 10px;margin-top:12px}.project-actions{margin-top:13px;display:flex;gap:12px;flex-wrap:wrap}.project-actions a{font-size:.85rem;font-weight:700;color:#1d4ed8}body.dark .project-actions a{color:#93c5fd}.menu-toggle{display:none;border:1px solid var(--line);background:white;border-radius:9px;padding:8px 11px;font-size:1.1rem}body.dark .menu-toggle{background:#142238;color:var(--ink)}
+.profile{background:white;border:1px solid var(--line);padding:28px;border-radius:22px;text-align:center;box-shadow:0 20px 55px #1e40af14}
+.avatar{width:160px;height:160px;margin:0 auto 18px;border-radius:50%;display:block;object-fit:cover;object-position:center 25%;background:#eff6ff;border:6px solid white;box-shadow:0 0 0 1px #bfdbfe}
+.profile p{font-size:.88rem;margin:4px 0 0}
+section{padding:78px 0}.heading{text-align:center;margin-bottom:42px}
+.kicker{color:var(--blue);font-weight:800;font-size:.78rem;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:2.15rem;letter-spacing:-1px;margin:7px 0}
+.heading p{color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:45px}
+.about-copy p{color:var(--muted);margin-bottom:14px}
+.info{background:var(--pale);border:1px solid #dbeafe;border-radius:17px;padding:22px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid #d6e5fb;font-size:.9rem}.row:last-child{border:0}.row strong{color:#1d4ed8;text-align:right}
+.alt{background:#f8fbff}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{border:1px solid var(--line);border-radius:16px;padding:23px;background:white;transition:.2s}
+.card:hover{transform:translateY(-4px);box-shadow:0 15px 35px #1e40af12;border-color:#bfdbfe}
+.icon{width:43px;height:43px;border-radius:12px;background:var(--pale);display:grid;place-items:center;color:var(--blue);font-size:1.25rem;margin-bottom:14px}
+.card h3{font-size:1.03rem;margin-bottom:7px}.card p{font-size:.9rem;color:var(--muted)}
+.tag{display:inline-block;background:#eff6ff;color:#1d4ed8;border-radius:20px;padding:4px 9px;font-size:.73rem;font-weight:700;margin:10px 4px 0 0}
+.timeline{max-width:750px;margin:auto;border-left:2px solid #bfdbfe;padding-left:27px}
+.item{position:relative;padding:0 0 28px}.item:before{content:"";position:absolute;left:-35px;top:7px;width:12px;height:12px;background:var(--blue);border:3px solid #dbeafe;border-radius:50%}
+.item h3{font-size:1.05rem}.meta{color:var(--blue);font-size:.85rem;font-weight:700}.item p{color:var(--muted);font-size:.92rem;margin-top:5px}
+.contact{background:linear-gradient(120deg,#1d4ed8,#0284c7);border-radius:22px;padding:45px 25px;text-align:center;color:white}
+.contact p{color:#dbeafe;max-width:580px;margin:10px auto 22px}.contact .btn{background:white;color:#1d4ed8;border-color:white}
+footer{padding:23px 0;border-top:1px solid var(--line);font-size:.84rem;color:var(--muted)}
+.theme-toggle{border:1px solid var(--line);background:white;color:var(--ink);border-radius:10px;padding:9px 12px;cursor:pointer;font-weight:700}
+.hero h1{animation:rise .8s ease both}.hero .badge{animation:rise .6s ease both}.reveal{opacity:0;transform:translateY(18px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}
+.learning-list{max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:14px}.learning-item{background:white;border:1px solid var(--line);border-radius:14px;padding:18px}.learning-item strong{display:block;margin-bottom:5px}.learning-item span{font-size:.88rem;color:var(--muted)}
+.goal{max-width:780px;margin:auto;text-align:center;color:var(--muted);font-size:1.03rem}.contact-form{max-width:650px;margin:26px auto 0;display:grid;gap:12px;text-align:left}.contact-form input,.contact-form textarea{width:100%;padding:13px 14px;border:1px solid #dbeafe;border-radius:10px;font:inherit}.contact-form textarea{min-height:115px;resize:vertical}.contact-form button{cursor:pointer}
+body.dark{--ink:#e5edf9;--muted:#aab8cc;--line:#26364d;--pale:#172a45;background:#0b1220;color:var(--ink)}body.dark header{background:#0b1220ed}body.dark .hero{background:radial-gradient(circle at 85% 25%,#1e3a5f,transparent 30%),linear-gradient(120deg,#0d1728,#0b1220)}body.dark .alt{background:#101b2d}body.dark .card,body.dark .profile,body.dark .learning-item,body.dark .theme-toggle{background:#142238;color:var(--ink)}body.dark .info{background:#142238;border-color:#26364d}body.dark .row{border-color:#26364d}body.dark .contact-form input,body.dark .contact-form textarea{background:#0b1220;color:var(--ink);border-color:#334155}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+footer .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:780px){.hero-grid,.about-grid{grid-template-columns:1fr}.profile{max-width:350px}.cards{grid-template-columns:1fr 1fr}.navlinks{gap:12px}.navlinks a:not(.btn){display:none}}
+@media(max-width:520px){.cards{grid-template-columns:1fr}.hero{padding:70px 0}section{padding:60px 0}h1{letter-spacing:-1.5px}.contact{padding:35px 20px}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"MD. Hridoy Bhuiya","url":"https://hridoypro1.github.io/","sameAs":["https://github.com/hridoypro1","https://www.linkedin.com/in/hridoy-bhuiya-59748843b/"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Daffodil International University"},"knowsAbout":["Python","Software Engineering","Artificial Intelligence","Machine Learning"]}</script>
+</head>
+<body>
+<a href="#home" class="skip-link">Skip to content</a>
+<header><nav class="container">
+<a class="logo" href="#home">HRIDOY<span>.</span></a>
+<div class="navlinks"><a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">☾</button><a class="btn" href="#contact">Contact</a></div>
+</nav></header>
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+<div><span class="badge">Aspiring Software &amp; AI Engineer</span>
+<h1>Hello, I'm<br><span>MD. Hridoy Bhuiya</span></h1>
+<p>I’m a Computing and Information Systems student passionate about software development, artificial intelligence, and using technology to solve real-world problems. I enjoy learning new tools and turning ideas into practical projects.</p>
+<div class="actions"><a class="btn" href="#projects">Explore My Work ↗</a><a class="btn light" href="#contact">Get In Touch</a></div><div class="social-row"><a class="social-link" href="https://github.com/hridoypro1" target="_blank" rel="noopener noreferrer">⌘ GitHub Profile ↗</a><a class="social-link" href="https://www.linkedin.com/in/hridoy-bhuiya-59748843b/" target="_blank" rel="noopener noreferrer">in LinkedIn ↗</a></div></div>
+<div class="profile"><img class="avatar" src="profile.jpg" alt="MD. Hridoy Bhuiya"><h3>MD. Hridoy Bhuiya</h3><p>Computing &amp; Information Systems</p><p>Daffodil International University</p></div>
+</div></section>
+
+<section id="about" class="reveal"><div class="container"><div class="heading"><span class="kicker">About Me</span><h2>A little about me</h2><p>Curious mind. Continuous learner. Future-focused engineer.</p></div>
+<div class="about-grid"><div class="about-copy">
+<p>Hello! I’m MD. Hridoy Bhuiya, a student of Computing and Information Systems (CIS) at Daffodil International University.</p>
+<p>My interests include software engineering, artificial intelligence, programming, and emerging technologies. I’m currently focused on strengthening my fundamentals, building hands-on experience, and developing solutions that are useful, reliable, and easy to use.</p>
+<p>My long-term goal is to grow into a skilled Software &amp; AI Engineer and contribute to meaningful technology projects.</p>
+</div><div class="info">
+<div class="row"><span>Name</span><strong>MD. Hridoy Bhuiya</strong></div>
+<div class="row"><span>Department</span><strong>Computing and Information Systems</strong></div>
+<div class="row"><span>University</span><strong>Daffodil International University</strong></div>
+<div class="row"><span>Career Interest</span><strong>Software &amp; AI Engineering</strong></div>
+<div class="row"><span>Location</span><strong>Bangladesh</strong></div>
+</div></div></div></section>
+
+<section class="alt reveal" id="education"><div class="container"><div class="heading"><span class="kicker">Education</span><h2>Academic Background</h2><p>My learning journey so far.</p></div>
+<div class="timeline"><div class="item"><span class="meta">Currently Studying</span><h3>Bachelor’s Degree — Computing and Information Systems (CIS)</h3><p>Daffodil International University · Bangladesh</p><p>Building a foundation in computing, programming, information systems, and problem-solving.</p></div></div>
+</div></section>
+
+<section id="skills" class="reveal"><div class="container"><div class="heading"><span class="kicker">What I’m Learning</span><h2>Skills &amp; Interests</h2><p>Areas I’m developing through coursework and practice.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">⌘</div><h3>Programming</h3><p>Developing programming fundamentals and problem-solving skills.</p><span class="tag">Python</span><span class="tag">Programming</span><span class="tag">Logic Building</span></div>
+<div class="card"><div class="icon">✦</div><h3>Artificial Intelligence</h3><p>Exploring AI concepts, machine learning, and intelligent applications.</p><span class="tag">AI</span><span class="tag">Machine Learning</span></div>
+<div class="card"><div class="icon">▣</div><h3>Software Development</h3><p>Interested in designing, building, testing, and improving software.</p><span class="tag">Software</span><span class="tag">Problem Solving</span></div>
+</div></div></section>
+
+<section class="reveal" id="learning"><div class="container"><div class="heading"><span class="kicker">My Focus</span><h2>Currently Learning</h2><p>Topics I’m exploring and building confidence in.</p></div><div class="learning-list"><div class="learning-item"><strong>Python Programming</strong><span>Practising programming fundamentals and problem solving.</span></div><div class="learning-item"><strong>Artificial Intelligence</strong><span>Exploring AI and machine learning concepts.</span></div><div class="learning-item"><strong>Software Engineering</strong><span>Learning how to plan, design, and develop useful software.</span></div><div class="learning-item"><strong>Web Technologies</strong><span>Improving my understanding of websites and user experiences.</span></div></div></div></section>
+
+<section class="alt reveal" id="goals"><div class="container"><div class="heading"><span class="kicker">Looking Ahead</span><h2>Career Goals</h2></div><p class="goal">My goal is to become a capable Software &amp; AI Engineer by strengthening my computer science fundamentals, practising consistently, building real projects, and learning how technology can solve meaningful problems.</p></div></section>
+
+<section class="alt reveal" id="projects"><div class="container"><div class="heading"><span class="kicker">Portfolio</span><h2>Projects &amp; Practice</h2><p>A space to showcase my work as I grow.</p></div>
+<div class="cards">
+<div class="card"><div class="icon">✓</div><h3>Student Task Planner</h3><p>A concept for organizing assignments, deadlines, and study tasks in one simple dashboard.</p><span class="tag">Concept Demo</span><span class="tag">Productivity</span><p class="project-note">Practice concept — not presented as a completed or deployed application.</p><div class="project-actions"><a href="https://github.com/hridoypro1" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a></div></div>
+<div class="card"><div class="icon">৳</div><h3>Personal Expense Tracker</h3><p>A practice concept for recording expenses, grouping spending, and viewing a monthly summary.</p><span class="tag">Concept Demo</span><span class="tag">Finance</span><p class="project-note">Practice concept — implementation and live demo are not yet available.</p><div class="project-actions"><a href="https://github.com/hridoypro1" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a></div></div>
+<div class="card"><div class="icon">✧</div><h3>AI Study Assistant</h3><p>A learning concept for helping students organize topics and generate revision prompts with AI.</p><span class="tag">Concept Demo</span><span class="tag">AI Learning</span><p class="project-note">Practice concept — an idea for future exploration, not a finished AI product.</p><div class="project-actions"><a href="https://github.com/hridoypro1" target="_blank" rel="noopener noreferrer">GitHub Profile ↗</a></div></div>
+</div></div></section>
+
+<section id="contact"><div class="container"><div class="contact"><span class="kicker" style="color:#dbeafe">Contact</span><h2>Let’s connect</h2><p>I’m open to learning opportunities, collaboration, and conversations about software development and AI.</p><a class="btn" href="mailto:Mohammadhridoy8890@gmail.com">Email Me</a> <a class="btn" href="https://github.com/hridoypro1" target="_blank" rel="noopener noreferrer" style="margin-left:8px">Visit My GitHub ↗</a> <a class="btn" href="https://www.linkedin.com/in/hridoy-bhuiya-59748843b/" target="_blank" rel="noopener noreferrer" style="margin:8px">Connect on LinkedIn ↗</a><form class="contact-form" id="contactForm"><input id="senderName" type="text" placeholder="Your name" required><input id="senderEmail" type="email" placeholder="Your email" required><textarea id="senderMessage" placeholder="Your message" required></textarea><button class="btn" type="submit">Send Message ↗</button></form></div></div></section>
+</main>
+<footer><div class="container"><span>© <span id="year"></span> MD. Hridoy Bhuiya. All rights reserved.</span><span><a href="https://github.com/hridoypro1" target="_blank" rel="noopener noreferrer">GitHub: @hridoypro1</a> · <a href="https://www.linkedin.com/in/hridoy-bhuiya-59748843b/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · Designed with care</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const toggle=document.getElementById('themeToggle');
+if(localStorage.getItem('hridoy-theme')==='dark') document.body.classList.add('dark');
+toggle.textContent=document.body.classList.contains('dark')?'☀':'☾';
+toggle.addEventListener('click',()=>{document.body.classList.toggle('dark');const dark=document.body.classList.contains('dark');localStorage.setItem('hridoy-theme',dark?'dark':'light');toggle.textContent=dark?'☀':'☾';});
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target);}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+document.getElementById('contactForm').addEventListener('submit',e=>{e.preventDefault();const name=document.getElementById('senderName').value;const email=document.getElementById('senderEmail').value;const message=document.getElementById('senderMessage').value;const subject=encodeURIComponent('Portfolio message from '+name);const body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\n\n'+message);window.location.href='mailto:Mohammadhridoy8890@gmail.com?subject='+subject+'&body='+body;});
+</script>
+</body>
+</html>
